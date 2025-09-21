@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "authorId": "Marvel",
+    "imagePath": "assets/images/spiderman.jpeg",
+    "caption": "Spiderman: Brand New Day",
+    "likes": 5,
+    "likedBy": []
+  },
+  {
+    "id": "2",
+    "authorId": "Cinematic jurassic",
+    "imagePath": "assets/images/anaconda.jpeg",
+    "caption": " Anaconda",
+    "likes": 3,
+    "likedBy": []
+  }
+]
